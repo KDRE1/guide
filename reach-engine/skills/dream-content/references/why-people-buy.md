@@ -195,7 +195,7 @@ Their keywords are the words buyers actually type. Research collects them (`step
 - **Main keyword:** the one phrase their product is named for ("budget planner printable").
 - **3 to 5 supporting phrases:** close variations buyers type ("monthly budget planner", "paycheck budget planner", "budget planner for moms").
 - **The buyer's phrases:** how they describe the problem in their own words ("the money's gone before payday").
-- **Phrases to avoid:** too broad, or the wrong buyer (for a budget planner for moms: "business budget", "college budget", "accounting").
+- **Phrases to avoid:** too broad, or the wrong buyer (for a budget planner for moms: "business budget", "college budget", "accounting"). Also any phrase with someone else's brand in it (`rules.md`, rule 24).
 
 **Where each one goes:**
 

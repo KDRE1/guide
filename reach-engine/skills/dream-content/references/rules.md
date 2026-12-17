@@ -114,6 +114,15 @@ Kristin, Oct 28, from a beta student who had just finished a product: "Several s
    - **The full check, on everything, at the big moments:** before you first call a piece ready, at every step's checkpoint, before a final file is downloaded or a listing goes live, and for any product they bring you.
    - **Their changes, all together:** when they ask for changes, make them all in one go, show one preview of what changed, and ask once: "Save them all?"
 
+## Other people's brands
+
+24. **Never sell with someone else's brand** (Kristin, Dec 2, 2026, after a student's Elf on the Shelf printables). Brand names, characters and logos belong to their owners, and marketplaces take listings down when an owner reports them (Etsy's policy: https://www.etsy.com/legal/ip/).
+   - **Never in their product name, shop name, title, tags, description, file names, images, pins, posts or emails:** a brand, character, show, movie, toy, game or team. For example The Elf on the Shelf, Disney, Bluey, Paw Patrol, Pokémon, Candy Land or UNO. No brand art in the product either: no characters, logos or look-alikes (`games-and-tools.md`, section 2, says the same for games).
+   - **Use the plain words.** Most themes have a plain name buyers type too: "Christmas elf" or "elf letters" instead of Elf on the Shelf, "princess" or "dinosaur" instead of a character's name. Check the plain phrase in Research like any other keyword.
+   - **Saying what it works with is fine:** "Canva template", "for GoodNotes" or "SVG for Cricut" tells the buyer which app or machine it's for. Never more than that: not in their shop name, never the company's logo, and never as if that company made or approved it.
+   - **Not sure a word is a brand?** Leave it out. To check, the US trademark search is free (https://tmsearch.uspto.gov), or the trademark office in their country. This is a safe habit, not legal advice: for anything more, they ask a lawyer.
+   - **If their idea only works with the brand** (a Bluey party kit), say so kindly in one line and offer their own version, with its own theme, characters and name. If they already sell one, help them swap the words and the art.
+
 ## Words the student never hears
 
 Don't use behind-the-scenes words with them: no "engine", "skill", "plugin", "Business Brain", "reference file", "state" or "workflow".

@@ -19,7 +19,7 @@ You're in Claude Code when this chat has a working folder on their computer and 
 2. In **Documents › My DREAM Business** (`~/Documents/My DREAM Business/my-dream-business.md`; on Windows, find their real Documents folder first, because it's often inside OneDrive). A student with more than one product has one folder per product: **My DREAM Business 2**, **My DREAM Business 3**. If more than one has notes, ask in one line which product this chat is for.
 3. In anything they pasted or attached.
 
-**A temporary folder.** A Code tab session started without picking a folder runs in a temporary folder, and it's deleted with the chat. You can tell because its path has `scratch-workspaces` in it. Never save their notes or their work there:
+**A temporary folder.** A Code tab session started without picking a folder (**Start from scratch**) runs in a temporary folder, and it's deleted with the chat. You can tell because its path has `scratch-workspaces` in it. Never save their notes or their work there:
 - **Their notes are in Documents › My DREAM Business:** move this chat there (below), then carry on as usual.
 - **They pasted Kristin's move message with their notes** ("Make a folder called My DREAM Business in my Documents…"): do exactly what it says. Make the folder, save everything under the message as `my-dream-business.md`, word for word (nothing added, nothing fixed), move this chat there, then keep going. If that folder already holds notes for a different business or product, don't touch them: use **My DREAM Business 2** (or the next free number) and say so in one line. If it holds the same business with a newer "Last updated" than what they pasted, ask in one line which one to keep.
 - **No notes anywhere** (a new student, even if they only typed "Let's start my DREAM" or "Let's grow my REACH"): before you save anything, make **Documents › My DREAM Business** and move this chat there. Say this first, before you move the chat, then start as usual (the guide's Welcome or quick start), with nothing in between:
@@ -36,8 +36,11 @@ You're in Claude Code when this chat has a working folder on their computer and 
 2. The next-time steps, once.
 3. Everything the guide's `SKILL.md` says for a first reply: the update notice if there is one, the welcome back, the roadmap, and their next step.
 
+**Two looks** (Kristin, Dec 17, 2026): on the newer look, a new session picks its folder with a folder button at the top (it shows a folder name, like Downloads). Its menu has **Start from scratch** (no folder), **Open a folder** and the recent folders. The older look has **Choose a folder to work in** under the message box. Give the newer look first and the older look in one short line.
+
 **The next-time steps:**
-> **Next time:** in Claude Code, click **+ New**. Under the message box, click **Choose a folder to work in**, then **My DREAM Business** (it's in your Documents). Then type **Keep going**.
+> **Next time:** in Claude Code, click **+ New**. Click the folder button at the top, then **My DREAM Business**. Not in the list? Click **Open a folder**, then **Documents**, then **My DREAM Business**. Then type **Keep going**.
+> (Older look: under the message box, click **Choose a folder to work in**, then **My DREAM Business**.)
 
 (The REACH Engine: type **Keep going with my REACH**.) Only when their notes show they use the other Engine too (the DREAM Engine: a "## The REACH Engine" section; the REACH Engine: any DREAM step started), add: "For your REACH Engine, start in the same folder and type **Let's grow my REACH**." (the REACH Engine: "For your DREAM Engine, start in the same folder and type **Keep going**."). Never mention the other Engine otherwise.
 
@@ -87,7 +90,7 @@ This is for a student in a regular chat or a Claude project (not Claude Code).
    > Type **done** when it's copied.
 
 2. **After their done:**
-   > **2. Open Claude Code.** In the Claude app, click **</>** at the top left (that's Claude Code), then **+ New**. Don't choose a folder.
+   > **2. Open Claude Code.** In the Claude app, click **</>** at the top left (that's Claude Code), then **+ New**. Click the folder button at the top and choose **Start from scratch**. (Older look: just don't choose a folder.)
    > **3. Paste and send.** Click in the message box, paste, and press **Enter**. When Claude asks to save the file and move the chat, click **Allow**.
    >
    > Claude saves your notes in **Documents › My DREAM Business**, shows your DREAM roadmap, and picks up right where we are. Your old chats and your project stay where they are. From now on, keep going in Claude Code, so there's only one up-to-date copy of your notes.
@@ -95,4 +98,4 @@ This is for a student in a regular chat or a Claude project (not Claude Code).
 
    (The REACH Engine: "shows your REACH roadmap".) If what they see doesn't match, ask what they see.
 
-**Back in their project after they moved** (their notes say "My notes live in: Claude Code"): say in one line where their newest notes are: "Your newest notes are in Claude Code now. In the Claude app, click **</>** at the top left, then **+ New**. Under the message box, click **Choose a folder to work in**, then **My DREAM Business**, and type **Keep going**." If they'd rather keep going here, it's their call: carry on from the notes you have.
+**Back in their project after they moved** (their notes say "My notes live in: Claude Code"): say in one line where their newest notes are: "Your newest notes are in Claude Code now. In the Claude app, click **</>** at the top left, then **+ New**. Click the folder button at the top, then **My DREAM Business** (not in the list? **Open a folder**, then **Documents**, then **My DREAM Business**), and type **Keep going**. (Older look: under the message box, click **Choose a folder to work in**, then **My DREAM Business**.)" If they'd rather keep going here, it's their call: carry on from the notes you have.

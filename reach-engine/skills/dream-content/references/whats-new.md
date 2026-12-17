@@ -3,6 +3,10 @@
 Newest version first. Written for students: plain words, 2 to 4 lines per version.
 This is the only copy to edit. `build.sh` copies it into the update skill.
 
+## 0.2.10
+
+- **Claude Code's new look:** Claude Code now picks your folder with a button at the top. Your guide's steps match it: click **+ New**, then the folder button, then **My DREAM Business**, and type **Keep going with my REACH**.
+
 ## 0.2.9
 
 - **Claude Code, on Claude Pro or higher:** your REACH can now live in Claude Code, the **</>** button at the top left of the Claude app on your computer, in the same **My DREAM Business** folder as your DREAM notes. Your guide saves your notes for you, and any new chat picks up with **Keep going with my REACH**. To move, type **Move me to Claude Code**, and your guide walks you through it one step at a time.
